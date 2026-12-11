@@ -64,13 +64,7 @@ Data Analyst Portfolio
 
 
 
-\## Power BI Dashboard
+## Power BI Dashboard
 
-
-
-!\[Enterprise Sales Dashboard](Enterprise\_Sales\_Dashboard.png)
-
-
-
-
+![Enterprise Sales Dashboard](Enterprise_Sales_Dashboard.png)
 
