@@ -1,0 +1,7 @@
+customer_segment,total_customers,total_revenue,avg_customer_value,avg_recency,avg_frequency
+Champions,341,5397299.95,15827.86,11.52,28.35
+Loyal Customers,204,2745833.05,13459.97,31.77,27.26
+At Risk,203,1860509.35,9165.07,97.41,19.28
+Potential Loyalists,257,1225355.59,4767.92,12.74,11.07
+Hibernating,433,771464.36,1781.67,223.23,5.14
+Regular Customers,152,642039.61,4223.94,37.64,10.12
