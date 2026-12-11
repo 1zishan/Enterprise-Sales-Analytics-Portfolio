@@ -1,0 +1,89 @@
+# ENTERPRISE SALES ANALYTICS PROJECT
+
+**Prepared by:** Zishan Solkar
+
+## 1. Project Overview
+
+This end-to-end data analytics project focuses on analyzing global retail sales performance using Python, SQL, Microsoft Excel and Power BI.
+
+## 2. Project Objectives
+
+- Analyze overall sales and profitability.
+- Identify high-performing product categories and regions.
+- Analyze monthly sales trends.
+- Develop interactive business dashboards.
+- Generate actionable business insights.
+
+## 3. Dataset
+
+- Dataset: Global Superstore
+- Period: 2011–2014
+- Records: 51,290
+- Business Domain: Retail and E-commerce
+
+## 4. Tools and Technologies
+
+- Python
+- Pandas
+- SQL
+- Microsoft Excel
+- Power BI
+
+## 5. Project Workflow
+
+### Python
+- Data cleaning and preprocessing
+- Missing value analysis
+- Duplicate record handling
+- Exploratory data analysis
+
+### SQL
+- Data querying and aggregation
+- Sales and profitability analysis
+- Regional and category-wise analysis
+- Business performance evaluation
+
+### Microsoft Excel
+- Data cleaning
+- PivotTables and PivotCharts
+- KPI calculations
+- Interactive slicers
+- Sales performance dashboard
+
+### Power BI
+- Business data visualization
+- Interactive dashboard development
+- Sales performance reporting
+
+## 6. Key Performance Indicators
+
+- Total Sales: 12,642,501.91
+- Total Profit: 1,467,457.29
+- Profit Margin: 11.61%
+- Total Orders: 25,035
+
+## 7. Key Business Insights
+
+- Technology leads overall category sales.
+- Central region demonstrates strong sales performance.
+- Monthly sales show fluctuations and an overall upward trend.
+- Regional and category filters enable detailed performance analysis.
+
+## 8. Conclusion
+
+This project demonstrates practical data analytics skills, including data preparation, SQL analysis, business intelligence, dashboard development and business reporting.
+
+The dashboards support data-driven decision-making by presenting important business metrics and sales trends.
+
+## 9. Project Status
+
+- Dataset: Completed
+- Python: Completed
+- SQL: Completed
+- Excel: Completed
+- Power BI: Completed
+- Documentation: Prepared
+- GitHub Publishing: Pending
+- LinkedIn Publishing: Pending
+
+**End of Project Report**
